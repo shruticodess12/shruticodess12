@@ -1,4 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shruti Tirpude
+ First-Year B.Tech CSE Student @ BIT Raipur
+
+ Currently Learning
+- C++
+- Java
+- CSS
+- Git & GitHub
+
+ Goals for 2026
+- Build 15+ Projects
+- Learn DSA
+- Contribute to Open Source
+- Crack my first internship
+
+   Connect with me
+LinkedIn:
+  (www.linkedin.com/in/shrutitirpude)
+Email:
+  (shrttirpude@gmail.com)
 
 <!--
 **shruticodess12/shruticodess12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
